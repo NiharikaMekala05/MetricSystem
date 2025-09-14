@@ -1,0 +1,62 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+label {
+    display: inline-block;
+    width: 10em;
+    padding-right: 1em;
+}
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+input[type="text"],
+input[type="number"] {
+  width: 60%;
+  box-sizing: border-box;
+  height: 2rem;               
+  padding: 0.4rem;
+}
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+.text-danger { color: #a30000; }        
+
+body {
+  margin-bottom: 60px;
+}
+
+.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+  color: var(--bs-secondary-color);
+  text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+  text-align: start;
+}
+
+.hero-geo{
+  width: 100vw;
+  min-height: 642px;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+
+  background: url("/images/image.png") center/cover no-repeat;
+
+  box-shadow: inset 0 0 0 2000px rgba(0,0,0,.12);
+}s
+
+
+.hero-card{ max-width: 760px; }
+
+
+.navbar .nav-link{ font-weight: 500; }

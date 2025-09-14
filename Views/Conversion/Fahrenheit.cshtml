@@ -1,0 +1,23 @@
+@model FahrenheitViewModel
+@{
+    ViewData["Title"] = "Metric System";
+}
+<h2>Convert Fahrenheit to Celsius</h2> 
+
+<form asp-controller="Conversion" asp-action="Fahrenheit" method="post">
+    <div asp-validation-summary="All" class="text-danger"></div>
+    <div>
+        <label asp-for="Fahrenheit">Fahrenheit Value</label>
+        <input asp-for="Fahrenheit"/>
+    </div>
+    <br/>
+    <div>
+        <label asp-for="Celsius">Celsius Value &nbsp;&nbsp;&nbsp;&nbsp;</label>
+        <input asp-for="Celsius" readonly />
+    </div>
+   <br/>
+   <div class="d-flex gap-2">
+   <button type="submit" asp-action="Fahrenheit">Convert</button>
+    <button asp-controller="Conversion" asp-action="Fahrenheit" formmethod="get">Clear</button> 
+   </div>
+   </form>
